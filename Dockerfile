@@ -1,4 +1,4 @@
-FROM golang:1.27.3-bookworm as builder
+FROM golang:1.27.4-bookworm as builder
 WORKDIR /app
 COPY . .
 RUN go build -v
